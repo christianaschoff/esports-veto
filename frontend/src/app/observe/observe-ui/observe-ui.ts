@@ -51,10 +51,10 @@ export class ObserveUi implements OnInit, OnDestroy {
   show = signal(true);
   localLoadingBatch = signal(true);
 
-  livePreview = signal(false);
-  isSettingsVisible = signal(false);  
-  stepCounter = signal(0);
-  bestOfText = computed(() => this.translate.getBestofText(this.state.bestOf()));
+   livePreview = signal(false);
+   isSettingsVisible = signal(false);
+   stepCounter = signal(0);
+   bestOfText = computed(() => this.translate.getBestofText(this.state.bestOf()));
 
   bans = computed(() => this.show() ? this.mapStatus().filter(x => x.pickNo === 0) : []);  
   picks = computed(() => this.show() ? this.mapStatus().filter(x => x.pickNo > 0) : []);    

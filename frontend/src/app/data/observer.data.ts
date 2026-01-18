@@ -20,4 +20,7 @@ export enum AnimationStyle {
   TOP = '1',
   BOTTOM = '2',
   RIGHT = '3',
+  DIAGONAL = '4',
+  FADE = '5',
+  SCALE = '6',
 }

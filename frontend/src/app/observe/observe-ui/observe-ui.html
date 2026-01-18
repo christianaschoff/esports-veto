@@ -28,57 +28,63 @@
         <h2>Ban</h2>
         <div class="pickban-container" [class]="{'pbc-720': this.osState.size() === this.Size.HDREADY, 
                                                 'pbc-1080': this.osState.size() === this.Size.FULLHD}">
-            @for (item of bansOneByOneAndCurrent(); track item.id) { 
-                <div class="parallel-box" style="--index: 0" 
-                    [class]="{'parallel-box-left': this.osState.animationStyle() === this.AnimationStyle.LEFT, 
-                    'parallel-box-top': this.osState.animationStyle() === this.AnimationStyle.TOP, 
-                    'parallel-box-right': this.osState.animationStyle() === this.AnimationStyle.RIGHT, 
-                    'parallel-box-bottom': this.osState.animationStyle() === this.AnimationStyle.BOTTOM}">
-                    <div class="parallel-mapname">
-                    {{ item.map.name }}
-                    </div>
-                    <div class="parallel-imagebox parallel-imagebox-red">
-                        <img ngSrc="{{item.map.image}}" width="220" height="120">            
-                    </div>
-                    <div class="parallel-player">
-                    {{ item.playerName }}
-                    </div>
-                </div>
-            }
+             @for (item of bansOneByOneAndCurrent(); track item.id) {
+                 <div class="parallel-box" style="--index: 0"
+                     [class]="{'parallel-box-left': this.osState.animationStyle() === this.AnimationStyle.LEFT,
+                     'parallel-box-top': this.osState.animationStyle() === this.AnimationStyle.TOP,
+                     'parallel-box-right': this.osState.animationStyle() === this.AnimationStyle.RIGHT,
+                     'parallel-box-bottom': this.osState.animationStyle() === this.AnimationStyle.BOTTOM,
+                     'parallel-box-diagonal': this.osState.animationStyle() === this.AnimationStyle.DIAGONAL,
+                     'parallel-box-fade': this.osState.animationStyle() === this.AnimationStyle.FADE,
+                     'parallel-box-scale': this.osState.animationStyle() === this.AnimationStyle.SCALE}">
+                     <div class="parallel-mapname">
+                     {{ item.map.name }}
+                     </div>
+                     <div class="parallel-imagebox parallel-imagebox-red">
+                         <img ngSrc="{{item.map.image}}" width="220" height="120">
+                     </div>
+                     <div class="parallel-player">
+                     {{ item.playerName }}
+                     </div>
+                 </div>
+             }
         </div>
         }
         @if(this.picksOneByOneAndCurrent().length > 0) {     
         <h2>Pick</h2>
         <div class="pickban-container" [class]="{'pbc-720': this.osState.size() === this.Size.HDREADY, 
                                                 'pbc-1080': this.osState.size() === this.Size.FULLHD}">
-            @for (item of picksOneByOneAndCurrent(); track item.id) { 
-                <div class="parallel-box parallel-box-left" style="--index: 0" 
-                    [class]="{'parallel-box-left': this.osState.animationStyle() === this.AnimationStyle.LEFT, 
-                    'parallel-box-top': this.osState.animationStyle() === this.AnimationStyle.TOP, 
-                    'parallel-box-right': this.osState.animationStyle() === this.AnimationStyle.RIGHT, 
-                    'parallel-box-bottom': this.osState.animationStyle() === this.AnimationStyle.BOTTOM}">
-                    <div class="parallel-mapname">
-                    {{ item.map.name }}
-                    </div>
-                    @if (this.state.currentGameState().vetoState === VetoState.VETO_DONE
-                    && $last && picks().length === item.pickNo) { 
-                        <div class="parallel-imagebox parallel-imagebox-yellow">
-                            <img ngSrc="{{item.map.image}}" width="220" height="120">            
-                        </div>
-                        <div class="parallel-player">
-                            Autopick
-                        </div>
-                        }
-                        @else {
-                            <div class="parallel-imagebox parallel-imagebox-green">
-                            <img ngSrc="{{item.map.image}}" width="220" height="120">            
-                        </div>
-                        <div class="parallel-player">
-                            {{ item.playerName }}
-                        </div>
-                        }
-                </div>
-            }
+             @for (item of picksOneByOneAndCurrent(); track item.id) {
+                 <div class="parallel-box" style="--index: 0"
+                     [class]="{'parallel-box-left': this.osState.animationStyle() === this.AnimationStyle.LEFT,
+                     'parallel-box-top': this.osState.animationStyle() === this.AnimationStyle.TOP,
+                     'parallel-box-right': this.osState.animationStyle() === this.AnimationStyle.RIGHT,
+                     'parallel-box-bottom': this.osState.animationStyle() === this.AnimationStyle.BOTTOM,
+                     'parallel-box-diagonal': this.osState.animationStyle() === this.AnimationStyle.DIAGONAL,
+                     'parallel-box-fade': this.osState.animationStyle() === this.AnimationStyle.FADE,
+                     'parallel-box-scale': this.osState.animationStyle() === this.AnimationStyle.SCALE}">
+                     <div class="parallel-mapname">
+                     {{ item.map.name }}
+                     </div>
+                     @if (this.state.currentGameState().vetoState === VetoState.VETO_DONE
+                     && $last && picks().length === item.pickNo) {
+                         <div class="parallel-imagebox parallel-imagebox-yellow">
+                             <img ngSrc="{{item.map.image}}" width="220" height="120">
+                         </div>
+                         <div class="parallel-player">
+                             Autopick
+                         </div>
+                         }
+                         @else {
+                             <div class="parallel-imagebox parallel-imagebox-green">
+                                 <img ngSrc="{{item.map.image}}" width="220" height="120">
+                             </div>
+                             <div class="parallel-player">
+                                 {{ item.playerName }}
+                             </div>
+                         }
+                 </div>
+             }
         </div>
         }   
     </div>

@@ -71,6 +71,26 @@
         }
     }
 
+    &.parallel-box-diagonal {
+        @starting-style {
+            opacity: 0;
+            transform: translateX(-60px) translateY(-60px);
+        }
+    }
+
+    &.parallel-box-fade {
+        @starting-style {
+            opacity: 0;
+        }
+    }
+
+    &.parallel-box-scale {
+        @starting-style {
+            opacity: 0;
+            transform: scale(0.5);
+        }
+    }
+
     .parallel-mapname {            
         padding-left: 1rem;
         margin-bottom: 0.6rem;
@@ -103,12 +123,12 @@
         margin-left: 10px;
         margin-right: 10px;
         padding: 0;
-        overflow: hidden;        
-        img { 
+        overflow: hidden;
+        img {
             object-fit: cover;
             position: relative;
-            left:-24px;            
-            transform: skew(-20deg);	
+            left:-24px;
+            transform: skew(-20deg);
         }
     }
 }
