@@ -14,7 +14,7 @@
     "name": "Arkadia",
     "link": "https://liquipedia.net/starcraft2/Arkadia",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/3v3/Arkadia.jpg"
   },
   {
@@ -113,7 +113,7 @@
     "name": "Desolator",
     "link": "https://liquipedia.net/starcraft2/Desolator",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/3v3/Desolator.jpg"
   },
   {
@@ -185,7 +185,7 @@
     "name": "Lost July",
     "link": "https://liquipedia.net/starcraft2/Lost_July",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/3v3/Lost_July.jpg"
   },
   {
@@ -284,7 +284,7 @@
     "name": "Rosebud LE",
     "link": "https://liquipedia.net/starcraft2/Rosebud_LE",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/3v3/Rosebud_LE.jpg"
   },
   {
@@ -356,7 +356,7 @@
     "name": "White Chamber",
     "link": "https://liquipedia.net/starcraft2/White_Chamber",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/3v3/White_Chamber.jpg"
   },
   {
@@ -366,6 +366,51 @@
     "link": "https://liquipedia.net/starcraft2/Whitewater_Line_LE",
     "introduction": "2018-11-20",
     "removal": "2024-11-24",
+    "image": "maps/starcraft2/3v3/Whitewater_Line_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M3V3",
+    "name": "Radiator LE",
+    "link": "https://liquipedia.net/starcraft2/Radiator_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/3v3/Radiator_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M3V3",
+    "name": "Augustine Fall LE",
+    "link": "https://liquipedia.net/starcraft2/Augustine_Fall_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/3v3/Augustine_Fall_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M3V3",
+    "name": "Canyon of Tribulation",
+    "link": "https://liquipedia.net/starcraft2/Canyon_of_Tribulation",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/3v3/Canyon_of_Tribulation.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M3V3",
+    "name": "Ujari",
+    "link": "https://liquipedia.net/starcraft2/Ujari",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/3v3/Ujari.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M3V3",
+    "name": "Whitewater Line LE",
+    "link": "https://liquipedia.net/starcraft2/Whitewater_Line_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
     "image": "maps/starcraft2/3v3/Whitewater_Line_LE.jpg"
   }
 ]

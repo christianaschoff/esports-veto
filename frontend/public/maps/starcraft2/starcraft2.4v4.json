@@ -32,7 +32,7 @@
     "name": "Ashen Cradle",
     "link": "https://liquipedia.net/starcraft2/Ashen_Cradle",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/4v4/Ashen_Cradle.jpg"
   },
   {
@@ -68,7 +68,7 @@
     "name": "Dystopian Complex",
     "link": "https://liquipedia.net/starcraft2/Dystopian_Complex",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/4v4/Dystopian_Complex.jpg"
   },
   {
@@ -194,7 +194,7 @@
     "name": "Morheimen",
     "link": "https://liquipedia.net/starcraft2/Morheimen",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/4v4/Morheimen.jpg"
   },
   {
@@ -365,7 +365,7 @@
     "name": "Tunguska",
     "link": "https://liquipedia.net/starcraft2/Tunguska",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/4v4/Tunguska.jpg"
   },
   {
@@ -385,5 +385,32 @@
     "introduction": "2016-03-28",
     "removal": "2017-07-18",
     "image": "maps/starcraft2/4v4/Void_Zone.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M4V4",
+    "name": "Old Estate",
+    "link": "https://liquipedia.net/starcraft2/Old_Estate",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/4v4/Old_Estate.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M4V4",
+    "name": "Research Site JD-2",
+    "link": "https://liquipedia.net/starcraft2/Research_Site_JD-2",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/4v4/Research_Site_JD-2.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M4V4",
+    "name": "Tropic Shores",
+    "link": "https://liquipedia.net/starcraft2/Tropic_Shores",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/4v4/Tropic_Shores.jpg"
   }
 ]

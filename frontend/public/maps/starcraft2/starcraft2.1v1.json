@@ -33,21 +33,21 @@
     "link": "https://liquipedia.net/starcraft2/Abyssal_Reef_LE",
     "introduction": "2017-01-24",
     "removal": "2018-01-22",
-     "image": "maps/starcraft2/1v1/Abyssal_Reef_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Abyssal Reef LE",
-     "link": "https://liquipedia.net/starcraft2/Abyssal_Reef_LE",
-     "introduction": "2024-11-25",
-     "removal": "2025-04-27",
-     "image": "maps/starcraft2/1v1/Abyssal_Reef_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Acolyte LE",
+    "image": "maps/starcraft2/1v1/Abyssal_Reef_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Abyssal Reef LE",
+    "link": "https://liquipedia.net/starcraft2/Abyssal_Reef_LE",
+    "introduction": "2024-11-25",
+    "removal": "2025-04-27",
+    "image": "maps/starcraft2/1v1/Abyssal_Reef_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Acolyte LE",
     "link": "https://liquipedia.net/starcraft2/Acolyte_LE",
     "introduction": "2017-07-18",
     "removal": "2017-11-14",
@@ -177,21 +177,21 @@
     "link": "https://liquipedia.net/starcraft2/Bel%27Shir_Vestige",
     "introduction": "2017-01-24",
     "removal": "2017-05-02",
-     "image": "maps/starcraft2/1v1/BelShir_Vestige.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Bridgehead",
-     "link": "https://liquipedia.net/starcraft2/Bridgehead",
-     "introduction": "2015-07-14",
-     "removal": "2015-11-10",
-     "image": "maps/starcraft2/1v1/Bridgehead.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Berlingrad LE",
+    "image": "maps/starcraft2/1v1/BelShir_Vestige.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Bridgehead",
+    "link": "https://liquipedia.net/starcraft2/Bridgehead",
+    "introduction": "2015-07-14",
+    "removal": "2015-11-10",
+    "image": "maps/starcraft2/1v1/Bridgehead.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Berlingrad LE",
     "link": "https://liquipedia.net/starcraft2/Berlingrad_LE",
     "introduction": "2021-10-19",
     "removal": "2022-07-19",
@@ -240,21 +240,21 @@
     "link": "https://liquipedia.net/starcraft2/Cactus_Valley",
     "introduction": "2015-03-31",
     "removal": "2015-07-14",
-     "image": "maps/starcraft2/1v1/Cactus_Valley.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Cactus Valley",
-     "link": "https://liquipedia.net/starcraft2/Cactus_Valley",
-     "introduction": "2017-01-24",
-     "removal": "2017-05-02",
-     "image": "maps/starcraft2/1v1/Cactus_Valley.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Catallena",
+    "image": "maps/starcraft2/1v1/Cactus_Valley.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Cactus Valley",
+    "link": "https://liquipedia.net/starcraft2/Cactus_Valley",
+    "introduction": "2017-01-24",
+    "removal": "2017-05-02",
+    "image": "maps/starcraft2/1v1/Cactus_Valley.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Catallena",
     "link": "https://liquipedia.net/starcraft2/Catallena",
     "introduction": "2017-07-18",
     "removal": "2017-11-14",
@@ -465,21 +465,21 @@
     "link": "https://liquipedia.net/starcraft2/Echo",
     "introduction": "2015-04-09",
     "removal": "2015-06-29",
-     "image": "maps/starcraft2/1v1/Echo.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Echo",
-     "link": "https://liquipedia.net/starcraft2/Echo",
-     "introduction": "2016-11-22",
-     "removal": "2017-01-24",
-     "image": "maps/starcraft2/1v1/Echo.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Ephemeron LE",
+    "image": "maps/starcraft2/1v1/Echo.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Echo",
+    "link": "https://liquipedia.net/starcraft2/Echo",
+    "introduction": "2016-11-22",
+    "removal": "2017-01-24",
+    "image": "maps/starcraft2/1v1/Echo.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Ephemeron LE",
     "link": "https://liquipedia.net/starcraft2/Ephemeron_LE",
     "introduction": "2019-08-21",
     "removal": "2020-03-10",
@@ -735,30 +735,30 @@
     "link": "https://liquipedia.net/starcraft2/King%27s_Cove_LE",
     "introduction": "2019-01-22",
     "removal": "2019-08-21",
-      "image": "maps/starcraft2/1v1/Kings_Cove_LE.jpg"
-    },
-    {
-      "game": "starcraft2",
-      "mode": "M1V1",
-      "name": "King's Cove LE",
-      "link": "https://liquipedia.net/starcraft2/King%27s_Cove_LE",
-      "introduction": "2024-11-25",
-      "removal": "2025-04-27",
-      "image": "maps/starcraft2/1v1/Kings_Cove_LE.jpg"
-    },
-    {
-      "game": "starcraft2",
-      "mode": "M1V1",
-      "name": "Korhal Carnage Knockout",
-     "link": "https://liquipedia.net/starcraft2/Korhal_Carnage_Knockout",
-     "introduction": "2016-03-28",
-     "removal": "2016-05-23",
-     "image": "maps/starcraft2/1v1/Korhal_Carnage_Knockout.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Last Fantasy LE",
+    "image": "maps/starcraft2/1v1/Kings_Cove_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "King's Cove LE",
+    "link": "https://liquipedia.net/starcraft2/King%27s_Cove_LE",
+    "introduction": "2024-11-25",
+    "removal": "2025-04-27",
+    "image": "maps/starcraft2/1v1/Kings_Cove_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Korhal Carnage Knockout",
+    "link": "https://liquipedia.net/starcraft2/Korhal_Carnage_Knockout",
+    "introduction": "2016-03-28",
+    "removal": "2016-05-23",
+    "image": "maps/starcraft2/1v1/Korhal_Carnage_Knockout.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Last Fantasy LE",
     "link": "https://liquipedia.net/starcraft2/Last_Fantasy_LE",
     "introduction": "2025-04-28",
     "removal": "2025-11-12",
@@ -852,21 +852,21 @@
     "link": "https://liquipedia.net/starcraft2/Neon_Violet_Square_LE",
     "introduction": "2017-11-14",
     "removal": "2018-05-15",
-     "image": "maps/starcraft2/1v1/Neon_Violet_Square_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Neon Violet Square LE",
-     "link": "https://liquipedia.net/starcraft2/Neon_Violet_Square_LE",
-     "introduction": "2024-11-25",
-     "removal": "2025-04-27",
-     "image": "maps/starcraft2/1v1/Neon_Violet_Square_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "New Gettysburg LE",
+    "image": "maps/starcraft2/1v1/Neon_Violet_Square_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Neon Violet Square LE",
+    "link": "https://liquipedia.net/starcraft2/Neon_Violet_Square_LE",
+    "introduction": "2024-11-25",
+    "removal": "2025-04-27",
+    "image": "maps/starcraft2/1v1/Neon_Violet_Square_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "New Gettysburg LE",
     "link": "https://liquipedia.net/starcraft2/New_Gettysburg_LE",
     "introduction": "2016-07-12",
     "removal": "2016-11-22",
@@ -998,42 +998,42 @@
     "removal": "2024-11-24",
     "image": "maps/starcraft2/1v1/Post-Youth_LE.jpg"
   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Pride of Altaris LE",
-     "link": "https://liquipedia.net/starcraft2/Pride_of_Altaris_LE",
-     "introduction": "2021-10-19",
-     "removal": "2022-07-19",
-     "image": "maps/starcraft2/1v1/Pride_of_Altaris_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Prion Terraces",
-     "link": "https://liquipedia.net/starcraft2/Prion_Terraces",
-     "introduction": "2015-11-10",
-     "removal": "2016-05-23",
-     "image": "maps/starcraft2/1v1/Prion_Terraces.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Proxima Station LE",
-     "link": "https://liquipedia.net/starcraft2/Proxima_Station_LE",
-     "introduction": "2017-01-24",
-     "removal": "2017-07-18",
-     "image": "maps/starcraft2/1v1/Proxima_Station_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Purity and Industry LE",
-     "link": "https://liquipedia.net/starcraft2/Purity_and_Industry_LE",
-     "introduction": "2020-03-10",
-     "removal": "2020-06-09",
-     "image": "maps/starcraft2/1v1/Purity_and_Industry_LE.jpg"
-   },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Pride of Altaris LE",
+    "link": "https://liquipedia.net/starcraft2/Pride_of_Altaris_LE",
+    "introduction": "2021-10-19",
+    "removal": "2022-07-19",
+    "image": "maps/starcraft2/1v1/Pride_of_Altaris_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Prion Terraces",
+    "link": "https://liquipedia.net/starcraft2/Prion_Terraces",
+    "introduction": "2015-11-10",
+    "removal": "2016-05-23",
+    "image": "maps/starcraft2/1v1/Prion_Terraces.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Proxima Station LE",
+    "link": "https://liquipedia.net/starcraft2/Proxima_Station_LE",
+    "introduction": "2017-01-24",
+    "removal": "2017-07-18",
+    "image": "maps/starcraft2/1v1/Proxima_Station_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Purity and Industry LE",
+    "link": "https://liquipedia.net/starcraft2/Purity_and_Industry_LE",
+    "introduction": "2020-03-10",
+    "removal": "2020-06-09",
+    "image": "maps/starcraft2/1v1/Purity_and_Industry_LE.jpg"
+  },
   {
     "game": "starcraft2",
     "mode": "M1V1",
@@ -1043,150 +1043,150 @@
     "removal": "2025-11-12",
     "image": "maps/starcraft2/1v1/Pylon_LE.jpg"
   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Radhuset Station LE",
-     "link": "https://liquipedia.net/starcraft2/Radhuset_Station_LE",
-     "introduction": "2023-09-29",
-     "removal": "2024-03-26",
-     "image": "maps/starcraft2/1v1/Radhuset_Station_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Redshift LE",
-     "link": "https://liquipedia.net/starcraft2/Redshift_LE",
-     "introduction": "2018-05-15",
-     "removal": "2018-08-14",
-     "image": "maps/starcraft2/1v1/Redshift_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Romanticide LE",
-     "link": "https://liquipedia.net/starcraft2/Romanticide_LE",
-     "introduction": "2020-10-01",
-     "removal": "2021-10-19",
-     "image": "maps/starcraft2/1v1/Romanticide_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Royal Blood LE",
-     "link": "https://liquipedia.net/starcraft2/Royal_Blood_LE",
-     "introduction": "2023-01-23",
-     "removal": "2023-10-02",
-     "image": "maps/starcraft2/1v1/Royal_Blood_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Ruins of Endion",
-     "link": "https://liquipedia.net/starcraft2/Ruins_of_Endion",
-     "introduction": "2016-03-28",
-     "removal": "2016-07-12",
-     "image": "maps/starcraft2/1v1/Ruins_of_Endion.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Ruins of Seras",
-     "link": "https://liquipedia.net/starcraft2/Ruins_of_Seras",
-     "introduction": "2015-03-31",
-     "removal": "2016-03-28",
-     "image": "maps/starcraft2/1v1/Ruins_of_Seras.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Sequencer LE",
-     "link": "https://liquipedia.net/starcraft2/Sequencer_LE",
-     "introduction": "2017-05-02",
-     "removal": "2017-07-18",
-     "image": "maps/starcraft2/1v1/Sequencer_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Simulacrum LE",
-     "link": "https://liquipedia.net/starcraft2/Simulacrum_LE",
-     "introduction": "2019-11-26",
-     "removal": "2020-06-09",
-     "image": "maps/starcraft2/1v1/Simulacrum_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Site Delta LE",
-     "link": "https://liquipedia.net/starcraft2/Site_Delta_LE",
-     "introduction": "2023-09-29",
-     "removal": "2024-11-24",
-     "image": "maps/starcraft2/1v1/Site_Delta_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Solaris LE",
-     "link": "https://liquipedia.net/starcraft2/Solaris_LE",
-     "introduction": "2023-09-29",
-     "removal": "2024-03-26",
-     "image": "maps/starcraft2/1v1/Solaris_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Stargazers LE",
-     "link": "https://liquipedia.net/starcraft2/Stargazers_LE",
-     "introduction": "2022-07-20",
-     "removal": "2023-01-23",
-     "image": "maps/starcraft2/1v1/Stargazers_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Stasis LE",
-     "link": "https://liquipedia.net/starcraft2/Stasis_LE",
-     "introduction": "2018-11-20",
-     "removal": "2019-01-22",
-     "image": "maps/starcraft2/1v1/Stasis_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Submarine LE",
-     "link": "https://liquipedia.net/starcraft2/Submarine_LE",
-     "introduction": "2020-06-09",
-     "removal": "2021-04-06",
-     "image": "maps/starcraft2/1v1/Submarine_LE.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Terraform",
-     "link": "https://liquipedia.net/starcraft2/Terraform",
-     "introduction": "2015-07-14",
-     "removal": "2015-11-10",
-     "image": "maps/starcraft2/1v1/Terraform.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "The King Sejong Station",
-     "link": "https://liquipedia.net/starcraft2/The_King_Sejong_Station",
-     "introduction": "2016-05-23",
-     "removal": "2016-11-22",
-     "image": "maps/starcraft2/1v1/The_King_Sejong_Station.jpg"
-   },
-   {
-     "game": "starcraft2",
-     "mode": "M1V1",
-     "name": "Thunderbird LE",
-     "link": "https://liquipedia.net/starcraft2/Thunderbird_LE",
-     "introduction": "2019-05-21",
-     "removal": "2019-11-26",
-     "image": "maps/starcraft2/1v1/Thunderbird_LE.jpg"
-   },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Radhuset Station LE",
+    "link": "https://liquipedia.net/starcraft2/Radhuset_Station_LE",
+    "introduction": "2023-09-29",
+    "removal": "2024-03-26",
+    "image": "maps/starcraft2/1v1/Radhuset_Station_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Redshift LE",
+    "link": "https://liquipedia.net/starcraft2/Redshift_LE",
+    "introduction": "2018-05-15",
+    "removal": "2018-08-14",
+    "image": "maps/starcraft2/1v1/Redshift_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Romanticide LE",
+    "link": "https://liquipedia.net/starcraft2/Romanticide_LE",
+    "introduction": "2020-10-01",
+    "removal": "2021-10-19",
+    "image": "maps/starcraft2/1v1/Romanticide_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Royal Blood LE",
+    "link": "https://liquipedia.net/starcraft2/Royal_Blood_LE",
+    "introduction": "2023-01-23",
+    "removal": "2023-10-02",
+    "image": "maps/starcraft2/1v1/Royal_Blood_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Ruins of Endion",
+    "link": "https://liquipedia.net/starcraft2/Ruins_of_Endion",
+    "introduction": "2016-03-28",
+    "removal": "2016-07-12",
+    "image": "maps/starcraft2/1v1/Ruins_of_Endion.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Ruins of Seras",
+    "link": "https://liquipedia.net/starcraft2/Ruins_of_Seras",
+    "introduction": "2015-03-31",
+    "removal": "2016-03-28",
+    "image": "maps/starcraft2/1v1/Ruins_of_Seras.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Sequencer LE",
+    "link": "https://liquipedia.net/starcraft2/Sequencer_LE",
+    "introduction": "2017-05-02",
+    "removal": "2017-07-18",
+    "image": "maps/starcraft2/1v1/Sequencer_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Simulacrum LE",
+    "link": "https://liquipedia.net/starcraft2/Simulacrum_LE",
+    "introduction": "2019-11-26",
+    "removal": "2020-06-09",
+    "image": "maps/starcraft2/1v1/Simulacrum_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Site Delta LE",
+    "link": "https://liquipedia.net/starcraft2/Site_Delta_LE",
+    "introduction": "2023-09-29",
+    "removal": "2024-11-24",
+    "image": "maps/starcraft2/1v1/Site_Delta_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Solaris LE",
+    "link": "https://liquipedia.net/starcraft2/Solaris_LE",
+    "introduction": "2023-09-29",
+    "removal": "2024-03-26",
+    "image": "maps/starcraft2/1v1/Solaris_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Stargazers LE",
+    "link": "https://liquipedia.net/starcraft2/Stargazers_LE",
+    "introduction": "2022-07-20",
+    "removal": "2023-01-23",
+    "image": "maps/starcraft2/1v1/Stargazers_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Stasis LE",
+    "link": "https://liquipedia.net/starcraft2/Stasis_LE",
+    "introduction": "2018-11-20",
+    "removal": "2019-01-22",
+    "image": "maps/starcraft2/1v1/Stasis_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Submarine LE",
+    "link": "https://liquipedia.net/starcraft2/Submarine_LE",
+    "introduction": "2020-06-09",
+    "removal": "2021-04-06",
+    "image": "maps/starcraft2/1v1/Submarine_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Terraform",
+    "link": "https://liquipedia.net/starcraft2/Terraform",
+    "introduction": "2015-07-14",
+    "removal": "2015-11-10",
+    "image": "maps/starcraft2/1v1/Terraform.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "The King Sejong Station",
+    "link": "https://liquipedia.net/starcraft2/The_King_Sejong_Station",
+    "introduction": "2016-05-23",
+    "removal": "2016-11-22",
+    "image": "maps/starcraft2/1v1/The_King_Sejong_Station.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Thunderbird LE",
+    "link": "https://liquipedia.net/starcraft2/Thunderbird_LE",
+    "introduction": "2019-05-21",
+    "removal": "2019-11-26",
+    "image": "maps/starcraft2/1v1/Thunderbird_LE.jpg"
+  },
   {
     "game": "starcraft2",
     "mode": "M1V1",
@@ -1311,96 +1311,177 @@
     "link": "https://liquipedia.net/starcraft2/Year_Zero_LE",
     "introduction": "2019-01-22",
     "removal": "2019-05-21",
-     "image": "maps/starcraft2/1v1/Year_Zero_LE.jpg"
-   },
-   {
+    "image": "maps/starcraft2/1v1/Year_Zero_LE.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "10000 Feet LE",
     "link": "https://liquipedia.net/starcraft2/10000_Feet_LE",
     "introduction": "2025-11-12",
-    "removal": "TBD",
-     "image": "maps/starcraft2/1v1/10000_Feet.jpg"
-   },
-   {
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/10000_Feet.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "Celestial Enclave LE",
     "link": "https://liquipedia.net/starcraft2/Celestial_Enclave_LE",
     "introduction": "2025-11-12",
-    "removal": "TBD",
-     "image": "maps/starcraft2/1v1/Celestial_Enclave.jpg"
-   },
-      {
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/Celestial_Enclave.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "El Dorado LE",
     "link": "https://liquipedia.net/starcraft2/El_Dorado_LE",
     "introduction": "2024-11-25",
     "removal": "2025-04-27",
-     "image": "maps/starcraft2/1v1/El_Dorado_LE.jpg"
-   },
-   {
+    "image": "maps/starcraft2/1v1/El_Dorado_LE.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "Mothership LE",
     "link": "https://liquipedia.net/starcraft2/Mothership_LE",
     "introduction": "2025-11-12",
-    "removal": "TBD",
-     "image": "maps/starcraft2/1v1/Mothership.jpg"
-   },
-   {
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/Mothership.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "Old Republic LE",
     "link": "https://liquipedia.net/starcraft2/Old_Republic_LE",
     "introduction": "2025-11-12",
-    "removal": "TBD",
-     "image": "maps/starcraft2/1v1/Old_Republic.jpg"
-   },
-   {
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/Old_Republic.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "Ruby Rock LE",
     "link": "https://liquipedia.net/starcraft2/Ruby_Rock_LE",
     "introduction": "2025-11-12",
-    "removal": "TBD",
-     "image": "maps/starcraft2/1v1/Ruby_Rock.jpg"
-   },
-   {
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/Ruby_Rock.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "Taito Citadel LE",
     "link": "https://liquipedia.net/starcraft2/Taito_Citadel_LE",
     "introduction": "2025-11-12",
-    "removal": "TBD",
-     "image": "maps/starcraft2/1v1/Taito_Citadel.jpg"
-   },
-   {
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/Taito_Citadel.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "Tourmaline LE",
     "link": "https://liquipedia.net/starcraft2/Tourmaline_LE",
     "introduction": "2025-11-12",
-    "removal": "TBD",
-     "image": "maps/starcraft2/1v1/Tourmaline.jpg"
-   },
-   {
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/Tourmaline.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "White Rabbit LE",
     "link": "https://liquipedia.net/starcraft2/White_Rabbit_LE",
     "introduction": "2025-11-12",
-    "removal": "TBD",
-     "image": "maps/starcraft2/1v1/White_Rabbit.jpg"
-   },
-   {
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/White_Rabbit.jpg"
+  },
+  {
     "game": "starcraft2",
     "mode": "M1V1",
     "name": "Winter Madness LE",
     "link": "https://liquipedia.net/starcraft2/Winter_Madness_LE",
     "introduction": "2025-11-12",
+    "removal": "2026-06-21",
+    "image": "maps/starcraft2/1v1/Winter_Madness.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "At Eternity's Edge LE",
+    "link": "https://liquipedia.net/starcraft2/At_Eternity's_Edge_LE",
+    "introduction": "2026-06-22",
     "removal": "TBD",
-     "image": "maps/starcraft2/1v1/Winter_Madness.jpg"
-   }
+    "image": "maps/starcraft2/1v1/At_Eternity's_Edge_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Blackrock LE",
+    "link": "https://liquipedia.net/starcraft2/Blackrock_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/1v1/Blackrock_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Fear and Faith LE",
+    "link": "https://liquipedia.net/starcraft2/Fear_and_Faith_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/1v1/Fear_and_Faith_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Lockdown LE",
+    "link": "https://liquipedia.net/starcraft2/Lockdown_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/1v1/Lockdown_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Old Sun Temple LE",
+    "link": "https://liquipedia.net/starcraft2/Old_Sun_Temple_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/1v1/Old_Sun_Temple_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Rainfall LE",
+    "link": "https://liquipedia.net/starcraft2/Rainfall_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/1v1/Rainfall_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Rorschach LE",
+    "link": "https://liquipedia.net/starcraft2/Rorschach_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/1v1/Rorschach_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Sanctuary III LE",
+    "link": "https://liquipedia.net/starcraft2/Sanctuary_III_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/1v1/Sanctuary_III_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M1V1",
+    "name": "Washout LE",
+    "link": "https://liquipedia.net/starcraft2/Washout_LE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/1v1/Washout_LE.jpg"
+  }
 ]

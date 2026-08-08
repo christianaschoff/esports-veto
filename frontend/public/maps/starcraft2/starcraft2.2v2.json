@@ -14,7 +14,7 @@
     "name": "Arctic Flowers LE",
     "link": "https://liquipedia.net/starcraft2/Arctic_Flowers_LE",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/2v2/Arctic_Flowers_LE.jpg"
   },
   {
@@ -32,7 +32,7 @@
     "name": "Breakwater LE",
     "link": "https://liquipedia.net/starcraft2/Breakwater_LE",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/2v2/Breakwater_LE.jpg"
   },
   {
@@ -50,7 +50,7 @@
     "name": "Crimson Research Lab LE",
     "link": "https://liquipedia.net/starcraft2/Crimson_Research_Lab_LE",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/2v2/Crimson_Research_Lab_LE.jpg"
   },
   {
@@ -104,7 +104,7 @@
     "name": "Emerald City CE",
     "link": "https://liquipedia.net/starcraft2/Emerald_City_CE",
     "introduction": "2018-11-20",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/2v2/Emerald_City_CE.jpg"
   },
   {
@@ -239,7 +239,7 @@
     "name": "Rohana LE",
     "link": "https://liquipedia.net/starcraft2/Rohana_LE",
     "introduction": "2024-11-25",
-    "removal": "TBD",
+    "removal": "2026-06-21",
     "image": "maps/starcraft2/2v2/Rohana_LE.jpg"
   },
   {
@@ -340,5 +340,50 @@
     "introduction": "2024-11-25",
     "removal": "TBD",
     "image": "maps/starcraft2/2v2/Yellowjacket.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M2V2",
+    "name": "Gemgarden LE",
+    "link": "https://liquipedia.net/starcraft2/Gemgarden_LE",
+    "introduction": "2025-11-12",
+    "removal": "TBD",
+    "image": "maps/starcraft2/2v2/Gemgarden_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M2V2",
+    "name": "New Bed of Chaos LE",
+    "link": "https://liquipedia.net/starcraft2/New_Bed_of_Chaos_LE",
+    "introduction": "2025-11-12",
+    "removal": "TBD",
+    "image": "maps/starcraft2/2v2/New_Bed_of_Chaos_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M2V2",
+    "name": "Rust Bucket LE",
+    "link": "https://liquipedia.net/starcraft2/Rust_Bucket_LE",
+    "introduction": "2025-11-12",
+    "removal": "TBD",
+    "image": "maps/starcraft2/2v2/Rust_Bucket_LE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M2V2",
+    "name": "Fields of Death CE",
+    "link": "https://liquipedia.net/starcraft2/Fields_of_Death_CE",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/2v2/Fields_of_Death_CE.jpg"
+  },
+  {
+    "game": "starcraft2",
+    "mode": "M2V2",
+    "name": "Sludge City",
+    "link": "https://liquipedia.net/starcraft2/Sludge_City",
+    "introduction": "2026-06-22",
+    "removal": "TBD",
+    "image": "maps/starcraft2/2v2/Sludge_City.jpg"
   }
 ]

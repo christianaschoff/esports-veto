@@ -135,7 +135,7 @@
       "Magma Mines",
       "Moebius Facility XX-1",
       "Shadowed Jungle",
-      "Shrines of Lizul",      
+      "Shrines of Lizul",
       "Snowy Mesa"
     ],
     "mapCount": 7
@@ -195,7 +195,7 @@
       "Arctic Gates",
       "Flooded City",
       "Overgrown Facility",
-      "Seeds of Aiur",      
+      "Seeds of Aiur",
       "Shrines of Lizul",
       "Snowy Mesa",
       "Traitor's Exile"
@@ -212,7 +212,7 @@
       "Flooded City",
       "Overgrown Facility",
       "Seeds of Aiur",
-      "Shrines of Lizul",      
+      "Shrines of Lizul",
       "Traitor's Exile"
     ],
     "mapCount": 7
@@ -221,7 +221,7 @@
     "seasonName": "2018 Season 2",
     "startDate": "2018-05-15",
     "closingDate": "2018-08-13",
-    "maps": [      
+    "maps": [
       "Dusty Gorge",
       "Flooded City",
       "Overgrown Facility",
@@ -240,7 +240,7 @@
       "Dusty Gorge",
       "Flooded City",
       "Overgrown Facility",
-      "Redstorm",      
+      "Redstorm",
       "Shrines of Lizul",
       "Traitor's Exile",
       "Ulzaan"
@@ -255,7 +255,7 @@
       "Dusty Gorge",
       "Emerald City CE",
       "Flooded City",
-      "Overgrown Facility",      
+      "Overgrown Facility",
       "Shrines of Lizul",
       "Traitor's Exile",
       "Ulzaan"
@@ -272,7 +272,7 @@
       "Emerald City CE",
       "Flooded City",
       "Overgrown Facility",
-      "Shrines of Lizul",      
+      "Shrines of Lizul",
       "Ulzaan"
     ],
     "mapCount": 7
@@ -359,7 +359,7 @@
     "startDate": "2020-09-30",
     "closingDate": "2021-01-25",
     "maps": [
-      "Arctic Dream LE",      
+      "Arctic Dream LE",
       "Efflorescence LE",
       "Emerald City CE",
       "Heavy Artillery LE",
@@ -771,26 +771,86 @@
       "Breakwater LE",
       "Crimson Research Lab LE",
       "Emerald City CE",
+      "Gemgarden LE",
+      "New Bed of Chaos LE",
       "Reclamation LE",
       "Rhoskallian LE",
       "Rohana LE",
+      "Rust Bucket LE",
       "Undercurrent LE",
       "Yellowjacket"
     ],
-    "mapCount": 9
+    "mapCount": 12
   },
   {
     "seasonName": "2026 Season 1",
-    "startDate": "2025-01-05",
+    "startDate": "2026-01-05",
     "closingDate": "2026-03-31",
     "maps": [
       "Arctic Flowers LE",
       "Breakwater LE",
       "Crimson Research Lab LE",
       "Emerald City CE",
+      "Gemgarden LE",
+      "New Bed of Chaos LE",
       "Reclamation LE",
       "Rhoskallian LE",
       "Rohana LE",
+      "Rust Bucket LE",
+      "Undercurrent LE",
+      "Yellowjacket"
+    ],
+    "mapCount": 12
+  },
+  {
+    "seasonName": "2026 Season 2",
+    "startDate": "2026-04-01",
+    "closingDate": "2026-06-21",
+    "maps": [
+      "Arctic Flowers LE",
+      "Breakwater LE",
+      "Crimson Research Lab LE",
+      "Emerald City CE",
+      "Gemgarden LE",
+      "New Bed of Chaos LE",
+      "Reclamation LE",
+      "Rhoskallian LE",
+      "Rohana LE",
+      "Rust Bucket LE",
+      "Undercurrent LE",
+      "Yellowjacket"
+    ],
+    "mapCount": 12
+  },
+  {
+    "seasonName": "2026 Season 2 (new maps)",
+    "startDate": "2026-06-22",
+    "closingDate": "2026-07-19",
+    "maps": [
+      "Fields of Death CE",
+      "Gemgarden LE",
+      "New Bed of Chaos LE",
+      "Reclamation LE",
+      "Rhoskallian LE",
+      "Rust Bucket LE",
+      "Sludge City",
+      "Undercurrent LE",
+      "Yellowjacket"
+    ],
+    "mapCount": 9
+  },
+  {
+    "seasonName": "2026 Season 3",
+    "startDate": "2026-07-20",
+    "closingDate": "2026-11-08",
+    "maps": [
+      "Fields of Death CE",
+      "Gemgarden LE",
+      "New Bed of Chaos LE",
+      "Reclamation LE",
+      "Rhoskallian LE",
+      "Rust Bucket LE",
+      "Sludge City",
       "Undercurrent LE",
       "Yellowjacket"
     ],
