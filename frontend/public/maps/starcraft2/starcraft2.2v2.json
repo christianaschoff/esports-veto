@@ -104,7 +104,7 @@
     "name": "Emerald City CE",
     "link": "https://liquipedia.net/starcraft2/Emerald_City_CE",
     "introduction": "2018-11-20",
-    "removal": "2026-06-21",
+    "removal": "TBD",
     "image": "maps/starcraft2/2v2/Emerald_City_CE.jpg"
   },
   {
@@ -344,18 +344,9 @@
   {
     "game": "starcraft2",
     "mode": "M2V2",
-    "name": "Gemgarden LE",
-    "link": "https://liquipedia.net/starcraft2/Gemgarden_LE",
-    "introduction": "2025-11-12",
-    "removal": "TBD",
-    "image": "maps/starcraft2/2v2/Gemgarden_LE.jpg"
-  },
-  {
-    "game": "starcraft2",
-    "mode": "M2V2",
     "name": "New Bed of Chaos LE",
     "link": "https://liquipedia.net/starcraft2/New_Bed_of_Chaos_LE",
-    "introduction": "2025-11-12",
+    "introduction": "2026-06-22",
     "removal": "TBD",
     "image": "maps/starcraft2/2v2/New_Bed_of_Chaos_LE.jpg"
   },
@@ -364,7 +355,7 @@
     "mode": "M2V2",
     "name": "Rust Bucket LE",
     "link": "https://liquipedia.net/starcraft2/Rust_Bucket_LE",
-    "introduction": "2025-11-12",
+    "introduction": "2026-06-22",
     "removal": "TBD",
     "image": "maps/starcraft2/2v2/Rust_Bucket_LE.jpg"
   },

@@ -771,16 +771,13 @@
       "Breakwater LE",
       "Crimson Research Lab LE",
       "Emerald City CE",
-      "Gemgarden LE",
-      "New Bed of Chaos LE",
       "Reclamation LE",
       "Rhoskallian LE",
       "Rohana LE",
-      "Rust Bucket LE",
       "Undercurrent LE",
       "Yellowjacket"
     ],
-    "mapCount": 12
+    "mapCount": 9
   },
   {
     "seasonName": "2026 Season 1",
@@ -791,16 +788,13 @@
       "Breakwater LE",
       "Crimson Research Lab LE",
       "Emerald City CE",
-      "Gemgarden LE",
-      "New Bed of Chaos LE",
       "Reclamation LE",
       "Rhoskallian LE",
       "Rohana LE",
-      "Rust Bucket LE",
       "Undercurrent LE",
       "Yellowjacket"
     ],
-    "mapCount": 12
+    "mapCount": 9
   },
   {
     "seasonName": "2026 Season 2",
@@ -811,24 +805,21 @@
       "Breakwater LE",
       "Crimson Research Lab LE",
       "Emerald City CE",
-      "Gemgarden LE",
-      "New Bed of Chaos LE",
       "Reclamation LE",
       "Rhoskallian LE",
       "Rohana LE",
-      "Rust Bucket LE",
       "Undercurrent LE",
       "Yellowjacket"
     ],
-    "mapCount": 12
+    "mapCount": 9
   },
   {
     "seasonName": "2026 Season 2 (new maps)",
     "startDate": "2026-06-22",
     "closingDate": "2026-07-19",
     "maps": [
+      "Emerald City CE",
       "Fields of Death CE",
-      "Gemgarden LE",
       "New Bed of Chaos LE",
       "Reclamation LE",
       "Rhoskallian LE",
@@ -844,8 +835,8 @@
     "startDate": "2026-07-20",
     "closingDate": "2026-11-08",
     "maps": [
+      "Emerald City CE",
       "Fields of Death CE",
-      "Gemgarden LE",
       "New Bed of Chaos LE",
       "Reclamation LE",
       "Rhoskallian LE",
